@@ -5,6 +5,10 @@
     padding: 22px 0;
 }
 
+.strip-2 {
+    margin-top: 40px;
+}
+
 .strip-in {
     display: flex;
     align-items: center;

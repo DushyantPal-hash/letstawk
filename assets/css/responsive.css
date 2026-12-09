@@ -1,5 +1,3 @@
-/* responsive.css - All media queries */
-
 @media(max-width:1024px) {
     .nav-dropdown-menu {
         min-width: 560px;
