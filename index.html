@@ -101,15 +101,113 @@
         </div>
       </div>
     </section>
-    <!-- STRIP -->
-    <div class="strip">
-      <div class="wrap strip-in">
-        <span>The upgrade from legacy IVR and template chatbots.</span>
-        <span class="d"></span><span><b>Natural speech</b></span>
-        <span class="d"></span><span><b>Real conversations</b></span>
-        <span class="d"></span><span><b>Acts, not just answers</b></span>
+    <!-- SCENARIO VOICE PREVIEWS -->
+    <section class="scenario-showcase" id="voice-scenarios" aria-labelledby="scenario-title">
+      <div class="wrap">
+        <div class="scenario-intro">
+          <div>
+            <span class="scenario-eyebrow">Real conversations, made simple</span>
+            <h2 id="scenario-title">Hear how an agent handles the everyday.</h2>
+          </div>
+          <p>Choose a call to explore the conversation, listen to a recording, and see exactly how it ends.</p>
+        </div>
+        <div class="scenario-demo-grid">
+          <div class="scenario-picker-column">
+            <div class="scenario-picker-heading">
+              <span>Choose a scenario</span>
+              <!-- <span class="scenario-scroll-hint">Scroll for more <span aria-hidden="true">↓</span></span> -->
+            </div>
+            <div class="scenario-list" role="listbox" aria-label="Call scenarios" tabindex="0">
+              <button class="scenario-option is-selected" type="button" role="option" aria-selected="true"
+                data-scenario="order-tracking">
+                <span class="scenario-number">01</span>
+                <span class="scenario-option-copy"><strong>Order tracking &amp; returns</strong><span>Find a delivery
+                    and arrange a return.</span></span>
+                <span class="scenario-category">Retail</span>
+              </button>
+              <button class="scenario-option" type="button" role="option" aria-selected="false"
+                data-scenario="admissions">
+                <span class="scenario-number">02</span>
+                <span class="scenario-option-copy"><strong>Admissions counselling</strong><span>Answer a course question
+                    and book a call.</span></span>
+                <span class="scenario-category">Education</span>
+              </button>
+              <button class="scenario-option" type="button" role="option" aria-selected="false"
+                data-scenario="hotel-booking">
+                <span class="scenario-number">03</span>
+                <span class="scenario-option-copy"><strong>Hotel reservations</strong><span>Check dates and confirm a
+                    stay.</span></span>
+                <span class="scenario-category">Travel</span>
+              </button>
+              <button class="scenario-option" type="button" role="option" aria-selected="false"
+                data-scenario="clinic-appointment">
+                <span class="scenario-number">04</span>
+                <span class="scenario-option-copy"><strong>Clinic appointments</strong><span>Find a time and send a
+                    reminder.</span></span>
+                <span class="scenario-category">Healthcare</span>
+              </button>
+              <button class="scenario-option" type="button" role="option" aria-selected="false"
+                data-scenario="delivery-update">
+                <span class="scenario-number">05</span>
+                <span class="scenario-option-copy"><strong>Delivery update</strong><span>Share an ETA and arrange a
+                    callback.</span></span>
+                <span class="scenario-category">Logistics</span>
+              </button>
+            </div>
+          </div>
+          <div class="scenario-player">
+            <div class="scenario-player-top">
+              <div class="scenario-player-icon" aria-hidden="true"><img src="images/logo/small-white-logo.webp"
+                  alt="Logo">
+              </div>
+              <div class="scenario-player-title">
+                <span class="scenario-player-kicker">Call preview</span>
+                <h3 id="scenario-name">Order tracking &amp; returns</h3>
+                <p id="scenario-summary">Retail · letstawk voice agent</p>
+              </div>
+              <span class="scenario-live-label"><span></span> Sample call</span>
+            </div>
+            <div class="scenario-waveform" aria-hidden="true">
+              <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+              <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+              <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+              <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+              <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+            </div>
+            <div class="scenario-audio-row">
+              <div class="scenario-language-picker" aria-label="Recording language">
+                <button type="button" class="scenario-language is-active" aria-pressed="true"
+                  data-language="en">English</button>
+                <button type="button" class="scenario-language" aria-pressed="false" data-language="hi">Hindi</button>
+                <button type="button" class="scenario-language" aria-pressed="false" data-language="ta">Tamil</button>
+                <button type="button" class="scenario-language" aria-pressed="false" data-language="te">Telugu</button>
+              </div>
+              <button type="button" class="scenario-load-audio" id="scenario-load-audio">Play recording</button>
+              <audio class="scenario-audio" controls preload="none" hidden
+                aria-label="Selected scenario voice recording"></audio>
+            </div>
+            <p class="scenario-audio-status" id="scenario-audio-status" role="status" aria-live="polite">
+            </p>
+            <div class="scenario-outcome">
+              <div class="scenario-outcome-heading">
+                <h4>How the call ends</h4>
+                <span>Clear next steps</span>
+              </div>
+              <ol class="scenario-steps" id="scenario-steps"></ol>
+            </div>
+          </div>
+        </div>
       </div>
-    </div>
+      <!-- STRIP -->
+      <div class="strip strip-2">
+        <div class="wrap strip-in">
+          <span>The upgrade from legacy IVR and template chatbots.</span>
+          <span class="d"></span><span><b>Natural speech</b></span>
+          <span class="d"></span><span><b>Real conversations</b></span>
+          <span class="d"></span><span><b>Acts, not just answers</b></span>
+        </div>
+      </div>
+    </section>
     <!-- FEATURES -->
     <style>
       .feat:hover {
@@ -603,6 +701,7 @@
   <div data-component="footer"></div>
   <!-- Script -->
   <script src="assets/js/components.js"></script>
+  <script src="assets/js/scenario-player.js"></script>
   <script>
     (function () {
       var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
