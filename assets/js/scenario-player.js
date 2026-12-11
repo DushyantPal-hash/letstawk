@@ -144,6 +144,72 @@
         ],
       ],
     },
+    "bank-loan-enquiry": {
+      title: "Bank loan enquiry",
+      category: "Finance",
+      summary: "Finance · letstawk voice agent",
+      steps: [
+        "Verified the outstanding balance",
+        "Explained the payment options",
+        "Scheduled a payment reminder",
+      ],
+      script: [
+        [
+          "Customer",
+          "I have a question about my credit card statement. There's an charge I don't recognize.",
+        ],
+        [
+          "Agent",
+          "I can help with that. Let me pull up your account details and take a look at the transaction in question.",
+        ],
+        [
+          "Customer",
+          "I see it now. It was a charge for a service I didn't use.",
+        ],
+        [
+          "Agent",
+          "I understand your concern. I'll flag this for review and initiate a refund process. You should see the credit applied to your account within 5-7 business days.",
+        ],
+        ["Customer", "That's helpful. Is there anything else I need to do?"],
+        [
+          "Agent",
+          "No, you're all set. The refund will be processed automatically, and you'll receive a confirmation email shortly. If you have any other questions, feel free to reach out.",
+        ],
+      ],
+    },
+    "credit-card-outstanding": {
+      title: "Credit card outstanding",
+      category: "Finance",
+      summary: "Finance · letstawk voice agent",
+      steps: [
+        "Verified the outstanding balance",
+        "Explained the payment options",
+        "Scheduled a payment reminder",
+      ],
+      script: [
+        [
+          "Customer",
+          "I have a question about my credit card statement. There's an charge I don't recognize.",
+        ],
+        [
+          "Agent",
+          "I can help with that. Let me pull up your account details and take a look at the transaction in question.",
+        ],
+        [
+          "Customer",
+          "I see it now. It was a charge for a service I didn't use.",
+        ],
+        [
+          "Agent",
+          "I understand your concern. I'll flag this for review and initiate a refund process. You should see the credit applied to your account within 5-7 business days.",
+        ],
+        ["Customer", "That's helpful. Is there anything else I need to do?"],
+        [
+          "Agent",
+          "No, you're all set. The refund will be processed automatically, and you'll receive a confirmation email shortly. If you have any other questions, feel free to reach out.",
+        ],
+      ],
+    },
   };
   var options = document.querySelectorAll(".scenario-option");
   var languageButtons = document.querySelectorAll(".scenario-language");

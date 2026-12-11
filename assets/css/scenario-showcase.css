@@ -75,7 +75,7 @@
     max-height: 360px;
     overflow-y: auto;
     overscroll-behavior: contain;
-    padding: 2px 8px 2px 2px;
+    padding: 0px 8px 0px 0px;
     scrollbar-color: #9da9e7 #e1e6fa;
     scrollbar-width: none;
 }
@@ -190,7 +190,7 @@
     flex: none;
     display: grid;
     place-items: center;
-    background: linear-gradient(135deg, #32618b, #643ba5);
+    background: linear-gradient(135deg, #80a4c4, #c0abe2, #a4aafa);
     border-radius: 15px;
 }
 
