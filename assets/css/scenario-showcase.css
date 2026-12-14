@@ -8,7 +8,7 @@
     grid-template-columns: 1fr .7fr;
     align-items: end;
     gap: 48px;
-    margin-bottom: 70px;
+    margin-bottom: 40px;
 }
 
 .scenario-eyebrow,
