@@ -81,6 +81,78 @@
         "Requested a relationship manager callback",
       ],
     },
+    "lead-qualification": {
+      title: "Lead Qualification",
+      summary: "Sales · letstawk voice agent",
+      steps: [
+        "Asked qualifying questions",
+        "Captured budget and timeline",
+        "Routed the lead to sales",
+      ],
+    },
+    "customer-support": {
+      title: "Customer Support",
+      summary: "Support · letstawk voice agent",
+      steps: [
+        "Identified the customer issue",
+        "Provided a resolution or ticket",
+        "Confirmed the next steps",
+      ],
+    },
+    "appointment-booking": {
+      title: "Appointment Booking",
+      summary: "Scheduling · letstawk voice agent",
+      steps: [
+        "Checked calendar availability",
+        "Booked the requested time slot",
+        "Sent a confirmation message",
+      ],
+    },
+    "order-confirmation": {
+      title: "Order Confirmation",
+      summary: "Retail · letstawk voice agent",
+      steps: [
+        "Confirmed the order details",
+        "Verified the delivery address",
+        "Sent the confirmation receipt",
+      ],
+    },
+    "cart-recovery": {
+      title: "Cart Recovery",
+      summary: "E-commerce · letstawk voice agent",
+      steps: [
+        "Reminded the customer of the cart",
+        "Offered assistance or a discount",
+        "Completed the purchase link",
+      ],
+    },
+    "payment-reminders": {
+      title: "Payment Reminders",
+      summary: "Finance · letstawk voice agent",
+      steps: [
+        "Confirmed the payment due date",
+        "Shared secure payment options",
+        "Set up a follow-up reminder",
+      ],
+    },
+    "feedback-surveys": {
+      title: "Feedback & Surveys",
+      summary: "Insights · letstawk voice agent",
+      steps: [
+        "Asked rating and feedback questions",
+        "Recorded the customer responses",
+        "Thanked the customer and closed",
+      ],
+    },
+    "event-promotions": {
+      title: "Event Promotions",
+      summary: "Marketing · letstawk voice agent",
+      steps: [
+        "Shared event details and dates",
+        "Checked the customer's interest",
+        "Registered the attendee",
+      ],
+    },
   };
 
   var options = document.querySelectorAll(".scenario-option");
